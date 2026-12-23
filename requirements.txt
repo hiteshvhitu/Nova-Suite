@@ -1,0 +1,7 @@
+# Nova Suite - Minimal Core Dependencies
+# Install later with: pip install -r requirements.txt
+# Note: cadquery-ocp provides pip-installable OpenCASCADE bindings (compatible with Python 3.9 - 3.12).
+
+pyside6
+cadquery
+numpy

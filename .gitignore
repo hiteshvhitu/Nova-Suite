@@ -1,0 +1,13 @@
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
